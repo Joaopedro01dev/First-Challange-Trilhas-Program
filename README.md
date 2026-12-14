@@ -44,6 +44,8 @@ Para desenvolvimento, você também pode abrir a pasta no VS Code e usar uma ext
 - [GitHub Wrapped](https://github.com/Joaopedro01dev/GitHub-Wrapped)
 - [Interactive Mini Poll](https://github.com/Joaopedro01dev/Interactive-Mini-Poll)
 - [Terminal Chatbot with Ollama](https://github.com/Joaopedro01dev/Terminal-Chatbot-with-Ollama)
+- [Banco Tio Patinhas](https://github.com/Joaopedro01dev/Uncle-Scrooge-Bank)
+- [Segundo Desafio do Programa Trilhas](https://github.com/Joaopedro01dev/Second-Challange-Trilhas-Program)
 
 ## Autor
 
