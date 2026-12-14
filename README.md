@@ -9,7 +9,7 @@ A página inicial funciona como ponto de entrada para as demais seções. A part
 ### Páginas
 
 - **Início (`index.html`)** — apresentação e atalhos para as demais seções, certificados e redes profissionais.
-- **Sobre mim (`about_me.html`)** — trajetória, interesses e objetivos do autor.
+- **Sobre mim (`about_me.html`)** — trajetória, interesses e objetivos.
 - **Projetos (`projects.html`)** — galeria com links para repositórios no GitHub.
 
 ## Tecnologias
